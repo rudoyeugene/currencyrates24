@@ -28,8 +28,8 @@ public class NumbersWidgetProvider extends AppWidgetProvider {
     private static final String ACTION_MANUAL_REFRESH = "com.rudyii.currencyrates24.ACTION_NUM_WIDGET_REFRESH";
     private static final String ACTION_TOGGLE_CURRENCY = "com.rudyii.currencyrates24.ACTION_NUM_WIDGET_TOGGLE_CCY";
 
-    private static final int COLOR_UP = 0xFF4ADE80;
-    private static final int COLOR_DOWN = 0xFFEF4444;
+    private static final int COLOR_UP = 0xFFEF4444;
+    private static final int COLOR_DOWN = 0xFF4ADE80;
 
     private static final int WIDTH_3X1_DP = 180;
     private static final int WIDTH_4X1_DP = 250;
